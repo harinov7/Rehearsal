@@ -1,0 +1,77 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#showTool,
+#decreaseButton,
+#resetButton,
+#increaseButton {
+    font-size: 24px;
+    background-color: brown;
+    color: whitesmoke;
+    border-radius: 5px;
+    min-width: 10%;
+}
+
+.induk {
+    padding: 10px;
+    background-color: hsl(0, 0%, 50%);
+    border-radius: 10px;
+    user-select: none;
+}
+
+.showDisplay {
+    background-color: hsl(0, 0%, 75%);
+    border-radius: 5px;
+    height: 50px;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.induk button {
+    background-color: hsl(0, 0%, 100%);
+    font-size: 20px;
+    font-weight: bold;
+    margin: 4px 1px;
+    height: 50px;
+    width: 50px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.induk button:hover {
+    background-color: hsl(0, 0%, 90%);
+}
+
+.induk button:active {
+    background-color: hsl(0, 0%, 80%);
+}
+
+.induk .samaDengan {
+    background-color: hsl(41, 100%, 69%);
+}
+
+.induk .samaDengan:hover {
+    background-color: hsl(41, 100%, 60%);
+}
+
+.induk .samaDengan:active {
+    background-color: hsl(41, 100%, 50%);
+}
+
+.induk .c {
+    background-color: hsl(0, 100%, 77%);
+}
+
+.induk .c:hover {
+    background-color: hsl(0, 100%, 70%);
+}
+
+.induk .c:active {
+   background-color: hsl(0, 100%, 65%);
+}
